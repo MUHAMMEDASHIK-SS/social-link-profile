@@ -19,7 +19,7 @@ body{
 }
 main{
     width:19rem;
-    height:28rem;
+    height:30rem;
     background-color: hsl(0, 0%, 12%);
     text-align: center;
     border-radius: 1rem;
@@ -75,6 +75,6 @@ main{
     main{
         width: 90%;
         margin:3.5% ;
-        height:29rem;
+        height:31rem;
     }
 }

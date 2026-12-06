@@ -12,15 +12,10 @@ This is a solution to the [Social links profile challenge on Frontend Mentor](ht
   - [Built with](#built-with)
   - [What I learned](#what-i-learned)
   - [Continued development](#continued-development)
-  - [Useful resources](#useful-resources)
-  - [AI Collaboration](#ai-collaboration)
 - [Author](#author)
-- [Acknowledgments](#acknowledgments)
-
-**Note: Delete this note and update the table of contents based on what sections you keep.**
 
 ## Overview
-
+this is a project that  in social link profile . there is a image with a circular shape its a task for us like beginners, and there also a colour change in buttons when the cursor appears. there also a design change in cursor they change to pointer when they appear in button tag 
 ### The challenge
 
 Users should be able to:
@@ -34,8 +29,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://github.com/MUHAMMEDASHIK-SS/social-link-profile.git)
-- Live Site URL: [Add live site URL here](https://social-link-profile19.netlify.app)
+- Solution URL: (https://github.com/MUHAMMEDASHIK-SS/social-link-profile.git)
+- Live Site URL:(https://social-link-profile19.netlify.app)
 
 ## My process
 
