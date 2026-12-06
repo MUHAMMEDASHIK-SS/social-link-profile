@@ -1,0 +1,80 @@
+@font-face {
+    font-family: "inter";
+    src: url("./fonts/Inter-VariableFont_slnt,wght.ttf");
+    font-weight: 400 600 700 ;
+    font-style: normal;
+    font-display: swap;
+}
+
+body{
+    width:auto;
+    height:100vh;
+    margin:0;
+    background-color: hsl(0, 0%, 8%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "inter", sans-serif;
+    font-size: 14px;
+}
+main{
+    width:19rem;
+    height:28rem;
+    background-color: hsl(0, 0%, 12%);
+    text-align: center;
+    border-radius: 1rem;
+}
+#photo{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1rem;
+    padding-top: 1.5rem;
+}
+#photo img{
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;
+    object-fit: cover;
+}
+#text{
+    font-size:11px;
+    color:hsl(0, 0%, 100%);
+}
+.l1{
+    color:hsl(75, 94%, 57%);
+    margin-top: -0.5rem;
+    margin-bottom: 1.5rem;
+}
+.l2{
+    margin-bottom: 0rem;
+    font-size: 14px;
+}
+#bottom{
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    padding: 1rem;
+}
+#bottom button{
+    height: 2rem;
+    margin-right: 1rem;
+    margin-left: 1rem;
+    cursor: pointer;
+    background-color:hsl(0, 0%, 20%);
+    border: none;
+    border-radius: 8px;
+    color: hsl(0, 0%, 100%);
+}
+#bottom button:hover{
+    background-color:hsl(75, 94%, 57%);
+    color: hsl(0, 0%, 8%);
+}
+
+
+@media screen and (max-width: 380px){
+    main{
+        width: 90%;
+        margin:3.5% ;
+        height:29rem;
+    }
+}
